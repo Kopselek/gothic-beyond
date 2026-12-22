@@ -38,7 +38,16 @@ Gothic Beyond brings the whole continent of Gothic 3, that is Myrtana, Nordmar a
 
 ## Progress
 
-**Production progress: 47%.** Release planned for 2027. [Progress in detail](PROGRESS.md).
+Estimated progress, allowing for work that has not been planned out yet.
+
+- **Main story** 70%
+- **Side quests** 20%
+- **World: Myrtana, Varant, Nordmar** 55%
+- **Characters and monsters** 45%
+- **Equipment** 35%
+- **Voices** 10%
+
+Release planned for 2027. [Progress in detail](PROGRESS.md).
 
 ## Films
 

@@ -1,15 +1,15 @@
 # Gothic Beyond: progress
 
-As of 2026-12-22. Website: <https://gothicbeyond.pl>
+As of 2026-12-23. Website: <https://gothicbeyond.pl>
 
-**Production progress: 47%**
+Estimated progress, allowing for work that has not been planned out yet.
 
-Calculated from my production checklist: a completed item counts in full, a started one at half.
-
-- closed production tasks: 368
-- confirmed quest cards: 61
-- faction armour sets: 29
-- lands in the game: 3
+- **Main story** 70%
+- **Side quests** 20%
+- **World: Myrtana, Varant, Nordmar** 55%
+- **Characters and monsters** 45%
+- **Equipment** 35%
+- **Voices** 10%
 
 Being rebuilt: Vengard, Varant.
 
