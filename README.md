@@ -19,12 +19,12 @@ An unofficial fan mod for Gothic II: Night of the Raven.
 
 Gothic Beyond brings the whole continent of Gothic 3, that is Myrtana, Nordmar and Varant, into the engine and style of Gothic 2. It is not a remake of Gothic 3, but a continuation of Gothic 2 on its land.
 
-- **The land of Gothic 3.** The map, the places and the buildings of the whole continent.
-- **Gothic 2’s style.** Combat, controls, dialogue camera, textures and models as in Khorinis.
-- **A story from scratch.** I start from Gothic 1 and Gothic 2 with Night of the Raven. Gothic 3’s story takes on a new meaning here.
-- **As dense as Khorinis.** Hand-placed locations, characters and quests instead of empty miles.
-- **Old friends.** Diego, Milten, Gorn, Lester, Lee, Lares and Xardas return. Each has a road of their own.
-- **Six chapters, three sides.** Along the way you choose the side you retake the cities for.
+- **The continent of Gothic 3** The whole map with all its places and buildings
+- **Gothic 2’s style** Combat, controls, dialogue camera, textures and models as in Khorinis
+- **A story from scratch** I am writing it as a continuation of Gothic 1 and Gothic 2 with Night of the Raven, so what you know from Gothic 3 takes on a new meaning here
+- **As dense as Khorinis** Hand-placed locations, characters and quests instead of empty miles
+- **Old friends** Diego, Milten, Gorn, Lester, Lee, Lares and Xardas return. Each has a road of their own
+- **Six chapters, three sides** Along the way you choose the side you retake the cities for
 
 <p align="center"><img src="assets/img/kadr-9-1280.jpg" alt="Nordmar: Wolf Clan." width="100%"></p>
 
