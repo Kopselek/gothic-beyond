@@ -2,7 +2,7 @@
 
 # Gothic Beyond – a mod for Gothic II: Night of the Raven
 
-**Gothic 3’s continent. Gothic 2’s engine and soul. A new story.**
+**I am moving the continent of Gothic 3 into Gothic 2 and writing a new story for it.**
 
 An unofficial fan mod for Gothic II: Night of the Raven.
 
@@ -40,11 +40,11 @@ Gothic Beyond brings the whole continent of Gothic 3, that is Myrtana, Nordmar a
 
 Estimated progress, allowing for work that has not been planned out yet.
 
-- **Main story** 70%
-- **Side quests** 20%
-- **World: Myrtana, Varant, Nordmar** 55%
-- **Characters and monsters** 45%
-- **Equipment** 35%
+- **Main story** 75%
+- **Side quests** 30%
+- **World: Myrtana, Varant, Nordmar** 60%
+- **Characters and monsters** 50%
+- **Equipment** 40%
 - **Voices** 10%
 
 Release planned for 2027. [Progress in detail](PROGRESS.md).

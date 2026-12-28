@@ -320,13 +320,6 @@ picture, img { display: block; width: 100%; height: auto }
 /* Boxes with a width of their own: --gutter counts from the window and would eat them on wide screens. */
 .about, .closing { --gutter: min(6vw, 5.75rem) }
 .about { max-width: 90rem; margin: auto }
-.pillars { counter-reset: pillar }
-.pillars > div { counter-increment: pillar }
-.pillars > div::after {
-  content: counter(pillar, decimal-leading-zero); position: absolute; top: -.52em; right: 0;
-  color: var(--ember);
-  font: 400 1.62rem/1 var(--display);
-}
 .tagline, .intro p { font-weight: 500 }
 .closing.wrap { font-style: italic; font-weight: 500 }
 .statement p { font-family: var(--literary); font-weight: 600 }
@@ -335,7 +328,7 @@ picture, img { display: block; width: 100%; height: auto }
 .pillars, .older { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 3vw }
 .pillars > div { padding-top: 1rem; position: relative }
 .pillars h3::before {
-  content: ""; position: absolute; inset: 0 clamp(3.5rem, 6vw, 7rem) auto 0;
+  content: ""; position: absolute; inset: 0 0 auto;
   height: 1px; background: var(--rim);
 }
 .pillars > div::before {
@@ -522,7 +515,6 @@ picture, img { display: block; width: 100%; height: auto }
 @media (max-width: 40rem) {
   .pillars { grid-template-columns: 1fr; gap: 1.1rem }
   .pillars > div { padding-top: .65rem }
-  .pillars > div::after { font-size: 1rem }
   .factions { grid-template-columns: minmax(0,21rem); gap: 2rem }
 }
 
@@ -661,7 +653,7 @@ footer p + p { margin-top: .4rem }
   .btn .arrow { transition: transform 150ms ease }
 @media (hover: hover) {   .btn:hover .arrow { transform: translateX(4px) } }
 }
-h1, h2, h3, h4, .counters b, .pillars > div::after { font-synthesis: none }
+h1, h2, h3, h4, .counters b { font-synthesis: none }
 :is(:lang(ru), :lang(uk)) :is(h2, h3, h4) { font-family: var(--literary); font-weight: 600 }
 a, button, summary { cursor: pointer; min-width: 44px; min-height: 44px }
 @media (hover: hover) {
